@@ -2,7 +2,7 @@
   "source": "Notion 26.3Q 미국DB",
   "databaseId": "0850296c-0da5-4d53-b3a6-2bf62ab932e0",
   "dataSourceId": "6df7fb69-2624-4a66-92e8-1e03afeea1ba",
-  "updated": "2026-11-21 04:10 KST",
+  "updated": "2026-11-24 09:07 KST",
   "links": {
     "AA": "https://app.notion.com/p/AA-Alcoa-Corporation-Q3-2026-3fa2cff291cc8104988ded86ad0bbf05",
     "AAL": "https://app.notion.com/p/AAL-American-Airlines-Group-Inc-Q3-2026-4032cff291cc8179b1a5f3c32968eb83",
@@ -60,6 +60,7 @@
     "CORZ": "https://app.notion.com/p/CORZ-Core-Scientific-Inc-Q3-2026-4102cff291cc81df86e2e3a75b39f2e7",
     "CPNG": "https://app.notion.com/p/CPNG-Coupang-Inc-Q3-2026-40e2cff291cc81d5b14df2fcba584879",
     "CRCL": "https://app.notion.com/p/CRCL-Circle-Internet-Group-Inc-Q3-2026-40e2cff291cc81a388a5cca3e49da3be",
+    "CRWD": "https://app.notion.com/p/CRWD-CrowdStrike-Holdings-Inc-Q3-2026-4212cff291cc81aeaa7cc00e404347b1",
     "CRWV": "https://app.notion.com/p/CRWV-CoreWeave-Inc-Q3-2026-4152cff291cc81d6a591ea400f1fe4c3",
     "CSCO": "https://app.notion.com/p/CSCO-Cisco-Systems-Inc-Q3-2026-4162cff291cc8145908eedd5ca622b61",
     "CVLT": "https://app.notion.com/p/CVLT-Commvault-Systems-Inc-Q3-2026-4062cff291cc811a8d59cf2207a88abc",
